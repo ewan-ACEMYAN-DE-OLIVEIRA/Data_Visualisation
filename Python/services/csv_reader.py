@@ -10,12 +10,11 @@ def load_csv ():
     """
     Traduire le fichier csv en dictionnaire
     """
-    dict_csv : dict = {}
-    key : list[str] = []
+    # dict_csv : dict = {}
+    list_data : list = []
     with open(CSV_PATH) as csvfile:
         spamreader = csv.DictReader(csvfile, delimiter=',')
-        print(type(spamreader))
-        # for row in spamreader:
-        #     print(row)
-        #     print(row['type'])
-    return spamreader
+        for row in spamreader:
+            list_data.append(row)
+            # print(row['type'])
+    return list_data
