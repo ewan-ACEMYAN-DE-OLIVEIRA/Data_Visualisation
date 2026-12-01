@@ -1,3 +1,4 @@
 images_ia_sample*
 venv/
 */.env
+*pycache*

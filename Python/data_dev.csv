@@ -1,5 +1,5 @@
-url,date,lieu_geographique,type,source, license, auteur
-https://i.instagram.com/art-illustration/img_00001.jpg,https://www.instagram.com/page/677814,instagram.com, 20-01-2001, canada, photographie, instagram.com,NC, benoit
-https://upload.wikimedia.org/produit/img_00002.jpg,https://www.wikimedia.org/page/423466,wikimedia.org, 02-12-2016,roumanie, photo, wikimedia.fr,SA, [jean, jeanne, greg]
-https://i.lemonde.fr/portrait/img_00003.jpg,https://www.lemonde.fr/page/429407,lemonde.fr, 11-08-2020, suisse,illustration, lemonde.fr, BY, charlie_B
-https://i.facebook.com/animaux/img_00004.jpg,https://www.facebook.com/page/272975,facebook.com, 03-03-2003,chine, archive, facebook.com, ND, null
+url,date,lieu_geographique,type,source,license,auteur
+https://i.instagram.com/art-illustration/img_00001.jpg, 20-01-2001, canada, photographie, instagram.com,NC, benoit
+https://upload.wikimedia.org/produit/img_00002.jpg, 02-12-2016,roumanie, photo, wikimedia.fr,SA, [jean; jeanne;greg]
+https://i.lemonde.fr/portrait/img_00003.jpg, 11-08-2020, suisse,illustration, lemonde.fr, BY, charlie_B
+https://i.facebook.com/animaux/img_00004.jpg, 03-03-2003,chine, archive, facebook.com, ND, null
