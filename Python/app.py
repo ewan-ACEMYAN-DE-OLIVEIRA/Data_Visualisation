@@ -1,11 +1,11 @@
 from flask import Flask
-from controller.csv_reader import load_csv
+from services.csv_reader import load_csv
 
 app = Flask(__name__)
 
 @app.route("/")
 def hello_world():
-    load_csv()
+    dict_date = load_csv()
     return "<p>Hello, World!</p>"
 
 
