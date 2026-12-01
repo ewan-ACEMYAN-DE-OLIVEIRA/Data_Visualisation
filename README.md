@@ -14,7 +14,7 @@ classDiagram
         Lien
         Date
         Lieu_geographique
-        Type [video surveillance, image web, archive, etc]
+        Type [video surveillance, réseau social, encyclopédie, archive, etc]
         Source 
         License
         Auteur
