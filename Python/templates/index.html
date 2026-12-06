@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Document</title>
+</head>
+<body class = "body">
+    <section id = "main_section">
+        <img class = "images" src ="{{ url_for('static', filename='images/logo.png') }}">
+        
+        <div class="presentation">
+            <h2>Vizora : L'image, au-delà du visuel.</h2>
+            <p>Explorez les statistiques et les informations clés de chaque image. Retrouvez en un seul endroit les sources, les auteurs, les dates, les métadonnées et bien d'autres détails.</p>
+        </div>
+
+        <section class = "main_content">
+            <div class = "arrow" id="left">
+                <img src = "{{ url_for('static', filename='images/arrow.svg') }}"/>
+            </div>
+            <div class ="graphic_area">
+                test
+            </div>
+            <div class = "arrow" id="right">
+                <img src = "{{ url_for('static', filename='images/arrow.svg') }}"/>
+            </div>
+        </section>
+    </section>
+    <footer>
+        <p>© Aceymian de Oliviera, Amara, Atherly, Nahi, Palot, Sene, (alexis)</p>
+    </footer>
+</body>
+</html>
