@@ -16,18 +16,15 @@
         </div>
 
         <section class = "main_content">
-            <div class = "arrow" id="left">
+            <a class = "arrow" id="left" href="{{ url_for('hello_world', g=precedent) }}">
                 <img src = "{{ url_for('static', filename='images/arrow.svg') }}"/>
-            </div>
+            </a>
             <div class ="graphic_area">
-                <ul>
-                    <li >
-                </ul>
-                <img src = "{{g}}">
+                <img src="{{image}}"/>
             </div>
-            <div class = "arrow" id="right">
+            <a class = "arrow" id="right" href="{{ url_for('hello_world', g=precedent) }}">
                 <img src = "{{ url_for('static', filename='images/arrow.svg') }}"/>
-            </div>
+            </a>
         </section>
     </section>
     <footer>
