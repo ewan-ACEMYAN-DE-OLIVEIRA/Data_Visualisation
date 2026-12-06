@@ -1,5 +1,6 @@
 from flask import Flask,render_template
 from services.csv_reader import load_csv
+from services.charts import render_chart
 
 app = Flask(__name__)
 
@@ -9,7 +10,9 @@ def hello_world():
     for row in dict_date :
     #    print(row)
         print(row["auteur"])
-    return render_template("index.html")
+    g = render_chart("licence_protegee")
+    print(g)
+    return render_template("index.html", g=g)
 
 @app.route("/test")
 def test():

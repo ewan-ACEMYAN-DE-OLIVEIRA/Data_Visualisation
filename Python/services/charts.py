@@ -264,7 +264,10 @@ def render_chart(chart_id, filtres=None):
     Dessine un graphique à la demande et renvoie les octets du PNG.
     Rien n'est écrit sur le disque. Lève KeyError si l'id est inconnu.
     """
+    # print(BUILDERS)
     fig = BUILDERS[chart_id](_filtrer(load_csv(), filtres or {}))
+    print(type(fig))
     buf = io.BytesIO()
-    fig.savefig(buf, format="png", bbox_inches="tight", facecolor=fig.get_facecolor())
-    return buf.getvalue()
+    fig.savefig("Python/static/images/temp.png", format="png", bbox_inches="tight", facecolor=fig.get_facecolor())
+    return "images/temp.png"
+    # return buf.getvalue()
