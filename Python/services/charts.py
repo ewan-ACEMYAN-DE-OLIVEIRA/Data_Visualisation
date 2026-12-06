@@ -14,6 +14,8 @@ from matplotlib.figure import Figure
 from matplotlib.ticker import MaxNLocator
 
 from services.csv_reader import load_csv
+from base64 import b64encode
+
 
 VERT = "#004943"
 BORDEAUX = "#5a1a2e"
@@ -266,8 +268,8 @@ def render_chart(chart_id, filtres=None):
     """
     # print(BUILDERS)
     fig = BUILDERS[chart_id](_filtrer(load_csv(), filtres or {}))
-    print(type(fig))
+    # print(type(fig))
     buf = io.BytesIO()
-    fig.savefig("Python/static/images/temp.png", format="png", bbox_inches="tight", facecolor=fig.get_facecolor())
-    return "images/temp.png"
-    # return buf.getvalue()
+    fig.savefig(buf, format="png", bbox_inches="tight", facecolor=fig.get_facecolor())
+    base64img = "data:image/png;base64,"+b64encode(buf.getvalue()).decode('ascii')
+    return base64img
