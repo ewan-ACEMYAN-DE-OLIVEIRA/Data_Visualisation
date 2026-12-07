@@ -1,0 +1,33 @@
+<div class="zone-swipe">
+  <input type="checkbox" id="toggle-swipe" class="swipe-input" />
+  <label for="toggle-swipe" class="carte">
+    Clique pour swipe à droite →
+  </label>
+</div>
+<style>
+    .zone-swipe {
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.swipe-input {
+  display: none;
+}
+
+.carte {
+  display: inline-block;
+  padding: 16px 24px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+/* Glissement vers la droite au clic */
+.swipe-input:checked + .carte {
+  transform: translateX(180px);
+}
+</style>

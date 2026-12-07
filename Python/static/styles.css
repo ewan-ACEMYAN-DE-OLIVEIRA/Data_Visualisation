@@ -1,0 +1,141 @@
+.body {
+    border: none;
+    border-radius: 0;
+
+    margin : 0px;
+    padding : 0px;
+    background-color: #fffef9;
+
+}
+
+.images {
+    border: none ;
+}
+
+.presentation {
+    background-color:#004643;
+    padding : 0.1dvh 3dvh;
+    border-radius: 25px;
+    color : white
+}
+
+.presentation h2 {
+    font-style: italic;
+
+}
+
+.presentation p {
+    font-size: 23px;
+}
+#main_section {
+    padding: 3dvh; 
+}
+
+/* Main content */
+.main_content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 60dvh;
+    justify-content: space-between;
+}
+
+.arrow img {
+    height: 8dvh;
+}
+
+#left{
+    height: 8dvh;
+    color : red;
+    rotate : 180deg;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #004643;
+    color: white;
+    text-align: center;
+}
+
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+}
+
+.menu_item {
+    position: relative;
+}
+
+.menu_titre {
+    color: #004643;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    padding-bottom: 6px;
+    display: inline-block;
+}
+
+.menu_titre::after {
+    content: " ▾";
+    font-size: 12px;
+    color: #7a9a96;
+}
+
+.menu_titre.actif {
+    border-bottom: 3px solid #7b1230;
+}
+
+.sous_menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    min-width: 230px;
+    background-color: #fffef9;
+    border: 1px solid #cfe0dc;
+    border-radius: 12px;
+    padding: 6px 0;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.menu_item:hover .sous_menu {
+    display: block;
+}
+
+.sous_menu a {
+    display: block;
+    padding: 8px 16px;
+    color: #004643;
+    text-decoration: none;
+}
+
+.sous_menu a:hover {
+    background-color: #e3efec;
+}
+
+.graphic_area {
+    flex: 1;
+    text-align: center;
+}
+
+.titre {
+    color: #7b1230;
+    font-size: 36px;
+    margin: 0 0 8px;
+}
+
+.graphique {
+    max-width: 100%;
+    max-height: 42dvh;
+}

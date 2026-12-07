@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Vizora</title>
+</head>
+<body class = "body">
+    <section id = "main_section">
+        <div class="entete">
+            <img class = "images" src ="{{ url_for('static', filename='images/logo.png') }}">
+
+            <nav class="menu">
+                {% for rub, items in menu.items() %}
+                <div class="menu_item">
+                    <span class="menu_titre {{ 'actif' if rub == rubrique else '' }}">{{ rub.capitalize() }}</span>
+                    <div class="sous_menu">
+                        {% for cid, libelle in items %}
+                        <a href="{{ url_for('hello_world', g=cid) }}">{{ libelle }}</a>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </nav>
+        </div>
+
+        <div class="presentation">
+            <h2>Vizora : L'image, au-delà du visuel.</h2>
+            <p>Explorez les statistiques et les informations clés de chaque image. Retrouvez en un seul endroit les sources, les auteurs, les dates, les métadonnées et bien d'autres détails.</p>
+        </div>
+        <section class = "main_content">
+            <a class = "arrow" id="left" href="{{ url_for('hello_world', g=precedent) }}">
+                <img src = "{{ url_for('static', filename='images/arrow.svg') }}"/>
+            </a>
+            <div class ="graphic_area">
+                <img src="{{image}}"/>
+            </div>
+            <a class = "arrow" id="right" href="{{ url_for('hello_world', g=suivant) }}">
+                <img src = "{{ url_for('static', filename='images/arrow.svg') }}"/>
+            </a>
+        </section>
+    </section>
+    <footer>
+        <p>© Aceymian de Oliviera, Amara, Atherly, Lambert, Nahi, Palot, Sene</p>
+    </footer>
+</body>
+</html>

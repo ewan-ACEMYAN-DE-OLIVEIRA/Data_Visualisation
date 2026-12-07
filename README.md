@@ -10,7 +10,7 @@ python gen_data.py
 
 ```mermaid
 classDiagram
-    class Data{ 
+    class Data{
         Lien
         Date
         Lieu_geographique
